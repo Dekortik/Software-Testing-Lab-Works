@@ -1,0 +1,15 @@
+import unittest
+
+class TestCalculator(unittest.TestCase):
+    def test_addition(self):
+        self.assertEqual(1 + 1, 2)
+    
+    def test_subtraction(self):
+        self.assertEqual(5 - 3, 2)
+    
+    def test_division_by_zero(self):
+        with self.assertRaises(ZeroDivisionError):
+            1 / 0
+
+if __name__ == '__main__':
+    unittest.main()
